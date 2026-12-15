@@ -267,6 +267,8 @@ Si pegas una consulta ya escrita, encima de las tarjetas aparece su **revisión*
   **Así queda corregida**, con un botón para copiarla. El resultado de la versión corregida es el de la
   tarjeta de ese motor.
 
+![Revisión de una consulta pegada con errores](img/manual/16-revision.png)
+
 ### 8.4 Modificar: editar una consulta
 
 Pulsa el lápiz de una tarjeta para editar su consulta.
